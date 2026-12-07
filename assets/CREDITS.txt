@@ -1,0 +1,41 @@
+作品與話題圖片來源與授權（取自 Wikimedia Commons）
+
+以下為 Commons 頁面標示的授權，未逐一追查原始權利人。
+遊戲、影集、動畫的 logo 與角色圖，商標與版權仍屬各公司，發布前請自行審閱。
+CC BY 與 CC BY-SA 的項目需要標示作者，請到來源頁查作者後標註。
+
+檔名 | 原檔 | 授權 | 來源頁 | 狀態
+2026-theboys.svg | The Boys TV series logo.svg | Public domain（Commons 標示） | https://commons.wikimedia.org/wiki/File:The_Boys_TV_series_logo.svg | 使用中
+2026-overwatch.jpg | Overwatch 2 - Tracer.jpg | CC BY 3.0（需標示作者） | https://commons.wikimedia.org/wiki/File:Overwatch_2_-_Tracer.jpg | 使用中
+2026-runeterra.png | Logo Legends of Runeterra.png | Public domain（Commons 標示） | https://commons.wikimedia.org/wiki/File:Logo_Legends_of_Runeterra.png | 使用中
+2026-edgerunners.png | Cyberpunk Edgerunners logo.png | Public domain（Commons 標示） | https://commons.wikimedia.org/wiki/File:Cyberpunk_Edgerunners_logo.png | 使用中
+2023-genshin.svg | Genshin Impact wordmark.svg | Public domain（Commons 標示） | https://commons.wikimedia.org/wiki/File:Genshin_Impact_wordmark.svg | 使用中
+2024-wuwa.svg | Wuthering Waves logo.svg | Public domain（Commons 標示） | https://commons.wikimedia.org/wiki/File:Wuthering_Waves_logo.svg | 使用中
+2024-zzz.svg | Zenless Zone Zero wordmark.svg | Public domain（Commons 標示） | https://commons.wikimedia.org/wiki/File:Zenless_Zone_Zero_wordmark.svg | 使用中
+topic-vacuum.svg | Blue vacuum cleaner.svg | CC0 | https://commons.wikimedia.org/wiki/File:Blue_vacuum_cleaner.svg | 使用中（吸塵器話題，示意圖）
+topic-aircon.svg | Air conditioning unit-en.svg | CC BY 3.0（需標示作者） | https://commons.wikimedia.org/wiki/File:Air_conditioning_unit-en.svg | 使用中（冷氣話題，示意圖）
+
+## 你提供的圖片包（來源與授權待你確認）
+檔名 | 用於 | 狀態
+aot.jpg | aot.jpg | 來源與授權待確認
+bleach.jpg | bleach.jpg | 來源與授權待確認
+breakingbad.jpg（已縮為 800px 寬） | breakingbad.jpg | 來源與授權待確認
+chainsawman.jpg | chainsawman.jpg | 來源與授權待確認
+demonslayer.jpg | demonslayer.jpg | 來源與授權待確認
+ganyu.jpg | ganyu.jpg | 待確認：遊戲角色美術，版權屬 miHoYo
+honkai3.jpg | honkai3.jpg | 來源與授權待確認
+jjk.jpg | jjk.jpg | 來源與授權待確認
+jojo.jpg | jojo.jpg | 來源與授權待確認
+lol.jpg | lol.jpg | 來源與授權待確認
+marvel.jpg | marvel.jpg | 來源與授權待確認
+marvelrivals.jpg | marvelrivals.jpg | 來源與授權待確認
+monsterhunter.jpg | monsterhunter.jpg | 來源與授權待確認
+onepiece.jpg | onepiece.jpg | 來源與授權待確認
+rezero.jpg | rezero.jpg | 來源與授權待確認
+starrail.jpg | starrail.jpg | 來源與授權待確認
+yugioh.jpg | yugioh.jpg | 來源與授權待確認
+runeterra-card.png（原檔名與既有 logo 重複，改名） | 2026-runeterra.png | 待確認：卡牌美術，版權屬 Riot Games
+topic-pegasus.jpg | 未放入頁面：你提供的圖是 Nike 商品棚拍（版權屬 Nike），無法確認是否為他的鞋款；待確認後再處理
+dog.jpg | 你提供的圖片包（狗狗照片） | 使用中（動保法與雙標）：來源與授權待你確認，請確認是否可公開使用
+naruto.jpg | 你提供的圖片包（火影忍者動畫截圖） | 使用中（火影忍者）：動畫截圖，版權屬原作與動畫製作公司；發布前請確認授權
+topic-igpu.png | 使用者本人拍攝（電腦後方接口照片） | 使用中（內顯跑遊戲）：本人拍攝，無第三方授權問題
