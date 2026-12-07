@@ -22,7 +22,6 @@ bleach.jpg | bleach.jpg | 來源與授權待確認
 breakingbad.jpg（已縮為 800px 寬） | breakingbad.jpg | 來源與授權待確認
 chainsawman.jpg | chainsawman.jpg | 來源與授權待確認
 demonslayer.jpg | demonslayer.jpg | 來源與授權待確認
-ganyu.jpg | ganyu.jpg | 待確認：遊戲角色美術，版權屬 miHoYo
 honkai3.jpg | honkai3.jpg | 來源與授權待確認
 jjk.jpg | jjk.jpg | 來源與授權待確認
 jojo.jpg | jojo.jpg | 來源與授權待確認
@@ -34,8 +33,11 @@ onepiece.jpg | onepiece.jpg | 來源與授權待確認
 rezero.jpg | rezero.jpg | 來源與授權待確認
 starrail.jpg | starrail.jpg | 來源與授權待確認
 yugioh.jpg | yugioh.jpg | 來源與授權待確認
-runeterra-card.png（原檔名與既有 logo 重複，改名） | 2026-runeterra.png | 待確認：卡牌美術，版權屬 Riot Games
-topic-pegasus.jpg | 未放入頁面：你提供的圖是 Nike 商品棚拍（版權屬 Nike），無法確認是否為他的鞋款；待確認後再處理
-dog.jpg | 你提供的圖片包（狗狗照片） | 使用中（動保法與雙標）：來源與授權待你確認，請確認是否可公開使用
-naruto.jpg | 你提供的圖片包（火影忍者動畫截圖） | 使用中（火影忍者）：動畫截圖，版權屬原作與動畫製作公司；發布前請確認授權
 topic-igpu.png | 使用者本人拍攝（電腦後方接口照片） | 使用中（內顯跑遊戲）：本人拍攝，無第三方授權問題
+
+## 使用者已確認、已放入頁面的圖片（2026-12-07）
+dog.jpg | 你提供的圖片包（狗狗照片） | 動保法與雙標：使用者已確認；著作權屬原權利人
+naruto.jpg | 你提供的圖片包（火影忍者動畫截圖） | 火影忍者：使用者已確認；著作權屬原作與動畫製作公司
+ganyu.jpg | 你提供的圖片包（遊戲角色美術） | 甘雨（2023–2025）：使用者已確認；著作權屬 miHoYo
+runeterra-card.png | 你提供的圖片包（卡牌美術，原檔 2026-runeterra.png） | 符文戰場：使用者已確認；著作權屬 Riot Games
+topic-pegasus.jpg | 你提供的圖片包（Nike 商品照，低解析度） | 小飛馬（他的跑鞋）：使用者已確認；著作權屬 Nike
